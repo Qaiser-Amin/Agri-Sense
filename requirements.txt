@@ -1,0 +1,5 @@
+streamlit>=1.44
+tensorflow>=2.15
+pillow>=10.0
+numpy>=1.26
+openai>=1.30.0
